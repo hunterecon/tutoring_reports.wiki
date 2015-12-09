@@ -1,5 +1,6 @@
 Things that can go wrong in report generation:
 
+
 the template to suppress output should be in the jupyter templates directory or in the same directory as the notebook to convert, but you may need to first modify the config file:
 https://github.com/ipython/ipython/issues/8868
 
